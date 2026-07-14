@@ -1,0 +1,530 @@
+/* ===========================
+   GOOGLE RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+
+    background:linear-gradient(-45deg,#ffd6e7,#ffc2d1,#ffe5ec,#fff0f5);
+    background-size:400% 400%;
+
+    animation:bgAnimation 12s ease infinite;
+
+    position:relative;
+
+}
+
+/* ===========================
+   ANIMATED BACKGROUND
+=========================== */
+
+@keyframes bgAnimation{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+/* ===========================
+   MAIN CARD
+=========================== */
+
+.container{
+
+    width:90%;
+    max-width:700px;
+
+    padding:50px;
+
+    text-align:center;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.25);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.15),
+    inset 0 0 20px rgba(255,255,255,.2);
+
+    animation:fadeUp 1s ease;
+
+    z-index:10;
+
+}
+
+/* ===========================
+   ENTRY ANIMATION
+=========================== */
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+   HEADINGS
+=========================== */
+
+h3{
+
+color:#ff4d88;
+
+font-size:22px;
+
+font-weight:600;
+
+}
+
+h1{
+
+margin-top:15px;
+
+font-size:52px;
+
+color:#ff0066;
+
+animation:heartbeat 2s infinite;
+
+}
+
+h2{
+
+margin-top:20px;
+
+color:#ff2d75;
+
+font-size:34px;
+
+}
+
+.text,
+#typing{
+
+margin-top:25px;
+
+font-size:21px;
+
+line-height:36px;
+
+color:#444;
+
+white-space:pre-line;
+
+}
+
+/* ===========================
+   HEARTBEAT
+=========================== */
+
+@keyframes heartbeat{
+
+0%{transform:scale(1);}
+25%{transform:scale(1.03);}
+50%{transform:scale(1);}
+75%{transform:scale(1.03);}
+100%{transform:scale(1);}
+
+}
+/* ===========================
+   BUTTONS
+=========================== */
+
+#startBtn,
+#yesBtn,
+#noBtn{
+
+    margin-top:35px;
+
+    padding:16px 42px;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+}
+
+/* Start & Yes */
+
+#startBtn,
+#yesBtn{
+
+    background:linear-gradient(135deg,#ff4d88,#ff0066);
+
+    color:white;
+
+    box-shadow:0 10px 30px rgba(255,0,102,.35);
+
+}
+
+/* No Button */
+
+#noBtn{
+
+    background:white;
+
+    color:#444;
+
+    margin-left:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+/* Hover */
+
+#startBtn:hover,
+#yesBtn:hover{
+
+    transform:translateY(-5px) scale(1.05);
+
+    box-shadow:0 18px 40px rgba(255,0,102,.45);
+
+}
+
+#noBtn:hover{
+
+    transform:scale(.95);
+
+}
+
+/* ===========================
+   BUTTON BOX
+=========================== */
+
+.btn-box{
+
+    margin-top:40px;
+
+}
+
+/* ===========================
+   BOUQUET IMAGE
+=========================== */
+
+.bouquet-img{
+
+    width:280px;
+
+    max-width:80%;
+
+    display:block;
+
+    margin:25px auto;
+
+    animation:popup .8s ease;
+
+    filter:drop-shadow(0 15px 30px rgba(0,0,0,.2));
+
+}
+
+@keyframes popup{
+
+0%{
+
+opacity:0;
+
+transform:scale(.2) rotate(-20deg);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:scale(1) rotate(0);
+
+}
+
+}
+
+/* ===========================
+   FLOATING HEARTS
+=========================== */
+
+.heart{
+
+    position:fixed;
+
+    bottom:-30px;
+
+    pointer-events:none;
+
+    animation:floatHeart 6s linear forwards;
+
+    z-index:1;
+
+}
+
+@keyframes floatHeart{
+
+0%{
+
+transform:translateY(0) scale(.8);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) scale(1.4);
+
+opacity:0;
+
+}
+
+}
+
+/* ===========================
+   MESSAGE
+=========================== */
+
+p{
+
+    color:#555;
+
+    line-height:32px;
+
+    font-size:20px;
+
+}
+/* ===========================
+   MOBILE RESPONSIVE
+=========================== */
+
+@media (max-width:768px){
+
+.container{
+
+    width:94%;
+
+    padding:30px 20px;
+
+}
+
+h1{
+
+    font-size:34px;
+
+}
+
+h2{
+
+    font-size:26px;
+
+}
+
+h3{
+
+    font-size:18px;
+
+}
+
+.text,
+#typing{
+
+    font-size:17px;
+
+    line-height:30px;
+
+}
+
+.btn-box{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    align-items:center;
+
+}
+
+#startBtn,
+#yesBtn,
+#noBtn{
+
+    width:100%;
+
+    margin:0;
+
+    font-size:18px;
+
+    padding:15px;
+
+}
+
+.bouquet-img{
+
+    width:220px;
+
+}
+
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#ff4d88;
+
+border-radius:20px;
+
+}
+
+/* ===========================
+   GLOW EFFECT
+=========================== */
+
+.container:hover{
+
+box-shadow:
+0 20px 60px rgba(255,0,100,.25),
+0 0 50px rgba(255,255,255,.35);
+
+}
+
+/* ===========================
+   FLOATING BLUR CIRCLES
+=========================== */
+
+body::before,
+body::after{
+
+content:"";
+
+position:absolute;
+
+border-radius:50%;
+
+filter:blur(70px);
+
+z-index:0;
+
+}
+
+body::before{
+
+width:260px;
+
+height:260px;
+
+background:#ff8fb8;
+
+top:-80px;
+
+left:-80px;
+
+opacity:.45;
+
+}
+
+body::after{
+
+width:280px;
+
+height:280px;
+
+background:#ffd1dc;
+
+bottom:-100px;
+
+right:-100px;
+
+opacity:.45;
+
+}
+
+/* ===========================
+   SMOOTH FADE
+=========================== */
+
+.fade{
+
+animation:fade .8s ease;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
